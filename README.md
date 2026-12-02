@@ -7,7 +7,7 @@ sends it.
 composer require hosmelq/sse
 ```
 
-Read the [full documentation](https://hosmelq.com/docs/sse-php).
+Read the [full documentation](https://hosmelq.com/docs/sse-php/v1/introduction/).
 
 ## Development
 
